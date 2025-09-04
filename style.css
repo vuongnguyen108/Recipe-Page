@@ -1,0 +1,215 @@
+:root {
+    --white-color: #fff;
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+    --brown-800: hsl(14, 45%, 36%);
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Outfit";
+}
+
+body {
+    background-color: var(--stone-100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    width: 50rem;
+    max-width: calc(100% - 32px);
+    background-color: var(--white-color);
+    padding: 30px;
+    border-radius: 10px;
+    margin: 30px;
+}
+
+/* Introduce */
+.introduce-img {
+    width: 100%;
+    text-align: center;
+}
+
+.introduce-img img {
+    width: 100%;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+h1 {
+    font-family: "Young Serif";
+    margin: 20px 0;
+    font-weight: 400;
+}
+
+.dish-decs {
+    font-size: 16px;
+    color: var(--stone-600);
+    line-height: 140%;
+    margin: 20px 0;
+}
+
+.time-cook {
+    background-color: var(--rose-50);
+    padding: 20px 30px 10px;
+    border-radius: 10px;
+}
+
+.time-cook h3 {
+    color: var(--rose-800);
+}
+
+.time-cook ul {
+    padding: 0 30px;
+}
+
+.time-cook li {
+    margin: 10px 0;
+    color: var(--stone-600);
+}
+
+.time-cook li::marker {
+    color: var(--rose-800);
+}
+
+.time-cook li p{
+    display: inline;
+    font-weight: 700;
+    margin-left: 20px;
+    color: var(--stone-600);
+}
+
+/* Ingredient  + INSTRUCTION*/
+.ingredient {
+    padding-top: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--stone-150);
+}
+
+h2 {    
+    font-family: "Young Serif";
+    font-weight: 400;   
+    color: var(--brown-800);
+}
+
+.ingredient-list {
+    padding: 0px 30px;
+}
+
+.ingredient-item {
+    line-height: 140%;
+    color: var(--stone-600);
+    padding-left: 20px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.ingredient-item::marker {
+    color: var(--brown-800);
+}
+
+/* INSTRUCTION */
+.instructions {
+    padding-top: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--stone-150);
+}
+
+ol {
+    padding: 0px 30px;
+}
+
+ol p {
+    display: inline-block;
+    font-weight: 600;
+    color: var(--stone-900)
+}
+
+ol li {
+    padding-left: 20px;
+    line-height: 140%;
+    color: var(--stone-600);
+    margin: 10px 0;
+}
+
+ol li::marker {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+/* Nutrition */
+.nutrition {
+    padding-top: 25px;
+}
+
+.nutrition-decs {
+    margin-top: 4px;
+    color: var(--stone-600);
+}
+
+table {
+    margin-top: 10px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr {
+    text-align: left; 
+}
+
+table tr:last-child th {
+    border: none;
+}
+
+
+table th {
+    border-bottom: 1px solid var(--stone-150);
+    padding: 8px 36px;
+}
+
+.nutri-name {
+    color: var(--stone-600);
+    font-weight: 400;
+}
+
+.nutri-quantity {
+    color: var(--brown-800);
+    font-weight: 600;
+}
+
+/* RESPONSIVE */ 
+@media (max-width: 374px) {
+    .main {
+        width: 100%;
+        margin: 0;
+        max-width: unset;
+        border-radius: unset;
+        padding-top: 0;
+    }
+    .introduce-img img {
+        width: calc(100% + 60px); /* 2 * 30px padding */
+        margin-left: -30px;       /* kéo ảnh ra ngoài padding */
+        margin-right: -30px;
+        border-radius: unset;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
